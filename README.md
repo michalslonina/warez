@@ -6,9 +6,9 @@ A security-first, multi-network P2P daemon written in Rust — an eventual repla
 
 ## Design
 
-- [Architecture](docs/architecture.md)
-- [Security model](docs/security.md)
-- [Control plane](docs/ipc.md)
+- [Architecture](server/docs/architecture.md)
+- [Security model](server/docs/security.md)
+- [Control plane](server/docs/ipc.md)
 
 ## Protocol roadmap
 
