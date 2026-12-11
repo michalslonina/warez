@@ -9,11 +9,11 @@ no routing changes.
 ```mermaid
 flowchart TD
     S["supervisor<br/>single-threaded · privileged<br/>no sockets · no state"]
-    C["control<br/>uid rustmule · SQLite<br/>policy · desired state"]
+    C["control<br/>uid warez · SQLite<br/>policy · desired state"]
     B["socket broker<br/>CAP_NET_RAW<br/>socket factory"]
-    W1["worker: bt<br/>uid rustmule-bt"]
-    W2["worker: ed2k<br/>uid rustmule-ed2k"]
-    W3["worker: soulseek<br/>uid rustmule-soulseek"]
+    W1["worker: bt<br/>uid warez-bt"]
+    W2["worker: ed2k<br/>uid warez-ed2k"]
+    W3["worker: soulseek<br/>uid warez-soulseek"]
     T["tun0<br/>external OpenVPN"]
 
     S -->|fork| C
@@ -42,9 +42,9 @@ flowchart TD
 | Role | UID | Capabilities | Owns |
 |---|---|---|---|
 | supervisor | root | `CAP_SETUID`, `CAP_SETGID`, `CAP_NET_RAW` | fork, cgroups, socketpairs, reaping |
-| control | `rustmule` | none | SQLite, config, policy, worker registry |
-| broker | `rustmule` | `CAP_NET_RAW` | socket creation, fd passing, shaping |
-| worker | `rustmule-<net>` | none | one protocol, one network |
+| control | `warez` | none | SQLite, config, policy, worker registry |
+| broker | `warez` | `CAP_NET_RAW` | socket creation, fd passing, shaping |
+| worker | `warez-<net>` | none | one protocol, one network |
 
 ## Fork rule
 
@@ -54,7 +54,7 @@ flowchart TD
 
 ## Startup
 
-1. `rustmule start` pins itself to its delegated cgroup subtree and becomes the supervisor.
+1. `warez start` pins itself to its delegated cgroup subtree and becomes the supervisor.
 2. Supervisor creates cgroup v2 subtrees and socketpairs, then forks `control`, `broker`, and one
    worker per enabled network.
 3. Each child blocks on its socketpair until the supervisor signals readiness, then applies

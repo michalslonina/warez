@@ -1,4 +1,4 @@
-# rustmule
+# warez
 
 A security-first, multi-network P2P daemon written in Rust — an eventual replacement for MLDonkey.
 

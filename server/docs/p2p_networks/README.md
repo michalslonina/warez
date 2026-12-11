@@ -1,6 +1,6 @@
 # P2P networks
 
-Inventory of every protocol in the rustmule roadmap, researched December 2026. One document per
+Inventory of every protocol in the warez roadmap, researched December 2026. One document per
 network; this page aggregates protocol features and client-level features separately.
 
 ## Aggregated features
