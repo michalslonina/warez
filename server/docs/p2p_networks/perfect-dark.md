@@ -29,6 +29,26 @@ distributed storage. Closed source, but still maintained.
 - ~30k nodes in 2018, declining since 2015.
 - Protocol is undocumented; reimplementation is not realistic.
 
+## Client features
+
+Reference client: Perfect Dark. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no (scrolling 'flow' text only) |
+| Private messages | no (requested, never implemented) |
+| File lists / browse | no (search/hash only) |
+| Profiles / user info | partial (anonymous sign IDs) |
+| Comments & ratings | no |
+| Friends / buddies | no |
+| Web UI / API / CLI | no (Windows GUI only) |
+| Media player / preview | no |
+| Forums / boards | yes (distributed anonymous boards) |
+| Hash links / collections | yes (add/copy hash to download) |
+| Bandwidth limits / scheduler | partial (rate limits tied to participation; no scheduler) |
+| Resume / partial files | yes (distributed encrypted blocks) |
+| Other | 40 GB minimum share, NTFS, self-update, ECDSA-signed boards/files |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Perfect_Dark_(P2P)>

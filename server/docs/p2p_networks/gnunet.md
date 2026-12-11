@@ -28,6 +28,26 @@ GNU's modular P2P framework: DHT, anonymity (GAP), file sharing (FS), name syste
 - Small research network; no reliable peer count.
 - Broad framework, not just file sharing.
 
+## Client features
+
+Reference client: GNUnet (FS, GNS, MESSENGER). Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (MESSENGER rooms over CADET) |
+| Private messages | yes (MESSENGER, receiver-hidden) |
+| File lists / browse | no (FS search/download only) |
+| Profiles / user info | partial (Ed25519 peer identity, GNS egos) |
+| Comments & ratings | no |
+| Friends / buddies | partial (GNS delegation and messenger contacts; no F2F graph) |
+| Web UI / API / CLI | partial (REST API, limited web UI, full CLI) |
+| Media player / preview | no (CONVERSATION provides voice) |
+| Forums / boards | no |
+| Hash links / collections | yes (gnunet://fs/... URIs, GNS names) |
+| Bandwidth limits / scheduler | yes (ATS quotas, per-service config) |
+| Resume / partial files | yes (FS download resume) |
+| Other | GNS (RFC 9498), VPN, reclaimID, erasure-coded blocks |
+
 ## Sources
 
 - <https://docs.gnunet.org/>

@@ -29,6 +29,26 @@ by the Storm botnet.
 - Relevant only as protocol history.
 - Do not implement unless targeting archive/compat scenarios.
 
+## Client features
+
+Reference client: original Overnet / MLDonkey. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | partial (MLDonkey friends chat) |
+| Private messages | partial (MLDonkey message command) |
+| File lists / browse | yes (peer file lists; MLDonkey files/gfr) |
+| Profiles / user info | partial (MLDonkey vfr/bw_stats) |
+| Comments & ratings | partial (MLDonkey local comments.met) |
+| Friends / buddies | yes (MLDonkey friend_add and friend slot) |
+| Web UI / API / CLI | yes (MLDonkey telnet :4000, HTTP :4080, GTK/Sancho GUIs) |
+| Media player / preview | no |
+| Forums / boards | no |
+| Hash links / collections | yes (bcp:// and ed2k:// links) |
+| Bandwidth limits / scheduler | partial (MLDonkey rate caps; no scheduler) |
+| Resume / partial files | yes (partial files) |
+| Other | multi-network daemon, DHT source lookup; network dead |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Overnet>

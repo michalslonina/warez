@@ -29,6 +29,26 @@ manager as its P2P networks. Not a P2P network — there is no peer discovery or
 - Useful as a fallback transport, not as a discovery network.
 - FTPS support is unverified.
 
+## Client features
+
+Reference client: MLDonkey. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no |
+| Private messages | no |
+| File lists / browse | no (direct URL only) |
+| Profiles / user info | no |
+| Comments & ratings | no |
+| Friends / buddies | no |
+| Web UI / API / CLI | yes (web UI :4080, telnet :4000, GTK GUI, console) |
+| Media player / preview | no |
+| Forums / boards | no |
+| Hash links / collections | no (plain URLs) |
+| Bandwidth limits / scheduler | yes (rate caps, bw_toggle; no time scheduler) |
+| Resume / partial files | yes (resume, .part files) |
+| Other | multi-network client, download queue, manual mirror sources |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/MLDonkey>

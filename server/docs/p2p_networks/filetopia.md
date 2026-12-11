@@ -28,6 +28,26 @@ Encrypted community client with discovery servers, user rooms, and credit-based 
 - Population was typically under ~4,000.
 - Closed source; limited protocol documentation.
 
+## Client features
+
+Reference client: Filetopia / Filetopia FX. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (public/private and user-hosted rooms) |
+| Private messages | yes (secure direct and offline messaging) |
+| File lists / browse | yes (fully browsable share lists) |
+| Profiles / user info | yes (user info in rooms and buddies) |
+| Comments & ratings | yes (board posts with comments and votes) |
+| Friends / buddies | yes (buddy/friends list) |
+| Web UI / API / CLI | no (Windows GUI; bouncer proxy) |
+| Media player / preview | unknown |
+| Forums / boards | yes (room walls and message boards) |
+| Hash links / collections | unknown |
+| Bandwidth limits / scheduler | yes (strict two-way trade ratio ~2:1) |
+| Resume / partial files | yes (watch list retries interrupted transfers) |
+| Other | free-share vs trade modes, bouncers, room moderation, encrypted rooms |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Filetopia>

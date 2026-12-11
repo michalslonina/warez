@@ -29,6 +29,26 @@ the libp2p Amino DHT plus gateways and pinning services.
 - Kubo's maintenance status changed in late 2026 — verify before depending on it.
 - `iroh`/`iroh-blobs` is a separate BLAKE3-based stack, not IPFS-compatible.
 
+## Client features
+
+Reference client: Kubo / Helia. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no (pubsub primitives are app-layer) |
+| Private messages | no |
+| File lists / browse | yes (ipfs ls/get, MFS, gateway directories) |
+| Profiles / user info | partial (ipfs id: PeerID, addresses, protocols) |
+| Comments & ratings | no |
+| Friends / buddies | partial (swarm peers and peerstore; no friends) |
+| Web UI / API / CLI | yes (CLI, RPC API, WebUI) |
+| Media player / preview | partial (browser/gateway renders; no built-in player) |
+| Forums / boards | no |
+| Hash links / collections | yes (CIDs, /ipfs/<cid>, IPNS) |
+| Bandwidth limits / scheduler | partial (stats bw, resource manager; no scheduler) |
+| Resume / partial files | yes (block-level retention) |
+| Other | pinning, MFS, IPNS, CAR import/export, UnixFS/DAG, gateways |
+
 ## Sources
 
 - <https://docs.ipfs.tech/concepts/bitswap/>

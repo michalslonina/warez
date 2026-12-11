@@ -29,6 +29,26 @@ multiplexing, peer identity, and optional discovery/routing modules.
 - A reasonable substrate only if several future networks need the same stack.
 - Adds a large dependency tree; protocol-specific stacks may be leaner.
 
+## Client features
+
+Reference client: rust-libp2p. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no core (gossipsub/floodsub are app-layer) |
+| Private messages | no core (request-response and streams) |
+| File lists / browse | no |
+| Profiles / user info | partial (identify: PeerID, multiaddrs, protocols) |
+| Comments & ratings | no |
+| Friends / buddies | partial (peerstore, Kademlia, mDNS, rendezvous) |
+| Web UI / API / CLI | no (library and examples; p2pd unverified) |
+| Media player / preview | no |
+| Forums / boards | no |
+| Hash links / collections | no (multihash/CID via app layer) |
+| Bandwidth limits / scheduler | partial (connection limits and metrics; no shaping) |
+| Resume / partial files | no |
+| Other | identify, ping, relay, DCUtR, AutoNAT, gossipsub, request-response, WebRTC |
+
 ## Sources
 
 - <https://libp2p.io/>

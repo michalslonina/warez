@@ -28,6 +28,26 @@ BitTorrent running entirely inside the I2P overlay, with I2P trackers and netDB.
 - Cross-seeding with clearnet is manual, via dual-network clients.
 - No Rust client exists; the I2P router itself has Rust implementations.
 
+## Client features
+
+Reference client: I2PSnark. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no |
+| Private messages | no (I2P messengers are separate apps) |
+| File lists / browse | partial (file priorities and completed files; no peer browse) |
+| Profiles / user info | no (configurable comment author name only) |
+| Comments & ratings | yes (per-torrent comments and community ratings) |
+| Friends / buddies | no |
+| Web UI / API / CLI | yes (router console web UI, limited add-torrent API) |
+| Media player / preview | yes (HTML5 player, audio playlist, image lightbox) |
+| Forums / boards | no (separate eepsite forums) |
+| Hash links / collections | yes (magnets, trackers, .torrent URLs) |
+| Bandwidth limits / scheduler | yes (per-torrent and global limits; no scheduler) |
+| Resume / partial files | yes (partial files and recheck) |
+| Other | built-in open tracker, I2P netDB, UDP trackers |
+
 ## Sources
 
 - <https://www.i2p.net/en/blog/2026/10/20/i2p_2.14.0_release/>

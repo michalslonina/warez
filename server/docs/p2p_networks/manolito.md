@@ -27,6 +27,26 @@ Pablo Soto's proprietary MP3-only network, Gnutella-derived with gateway superno
 - Protocol reverse-engineered by Wireshark; many details remain proprietary.
 - Do not implement.
 
+## Client features
+
+Reference client: Blubster / Piolet. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (text; Piolet adds voice chat) |
+| Private messages | unknown (likely room-based only) |
+| File lists / browse | unknown |
+| Profiles / user info | partial (nick, shares) |
+| Comments & ratings | no |
+| Friends / buddies | yes (Hot List) |
+| Web UI / API / CLI | no (GUI only) |
+| Media player / preview | yes (internal MP3 player, playlists) |
+| Forums / boards | no |
+| Hash links / collections | yes (mp2p:// links, SHA-1, playlists/collections) |
+| Bandwidth limits / scheduler | unknown |
+| Resume / partial files | yes (autoresume) |
+| Other | MP3/Ogg only, multisource UDP downloads, adware in some builds |
+
 ## Sources
 
 - <https://www.wireshark.org/docs/dfref/m/manolito.html>

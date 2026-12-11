@@ -29,6 +29,26 @@ generic Kademlia and with Overnet.
 - Serverless, so shutting down servers does not kill it.
 - Not anonymous; DPI can identify the traffic as P2P.
 
+## Client features
+
+Reference client: eMule / aMule. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | partial (inherited client chat, not Kad-native) |
+| Private messages | yes (eD2k messages after Kad lookup) |
+| File lists / browse | yes (eD2k share lists) |
+| Profiles / user info | partial (client details; no social profile) |
+| Comments & ratings | yes (comments and ratings published via Kad) |
+| Friends / buddies | yes (friend list, plus Kad buddy relay) |
+| Web UI / API / CLI | yes (same as eD2k) |
+| Media player / preview | yes (partial-file preview via external player) |
+| Forums / boards | no |
+| Hash links / collections | yes (ed2k:// links, collections) |
+| Bandwidth limits / scheduler | yes (up/down caps, scheduler) |
+| Resume / partial files | yes (.part files) |
+| Other | Kad keyword and source lookup, nodes.dat bootstrap, KadGlobe telemetry |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Kad_network>

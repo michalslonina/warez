@@ -28,6 +28,26 @@ Friend-to-friend secure suite: chat, mail, forums, channels, and files over a we
 - Optional Turtle tunnels provide anonymous transfers.
 - F2F means there is no global search source.
 
+## Client features
+
+Reference client: RetroShare. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (chat lobbies/rooms) |
+| Private messages | yes (encrypted mail, offline store-and-forward) |
+| File lists / browse | yes (shared-file lists, friend directory browsing) |
+| Profiles / user info | yes (PGP identities, profiles, avatars) |
+| Comments & ratings | yes (channel/board/file comments and votes) |
+| Friends / buddies | yes (PGP-certified web of trust) |
+| Web UI / API / CLI | yes (optional web UI + JSON REST API, headless service) |
+| Media player / preview | partial (MediaPlayerWidget, partial-file streaming) |
+| Forums / boards | yes (GXS forums and boards) |
+| Hash links / collections | yes (retroshare:// links, RsCollection .rsfc) |
+| Bandwidth limits / scheduler | yes (limits, Turtle relay budget; no time scheduler) |
+| Resume / partial files | yes |
+| Other | Turtle anonymous routing, VoIP, distant chat, channels |
+
 ## Sources
 
 - <https://retroshare.cc/>

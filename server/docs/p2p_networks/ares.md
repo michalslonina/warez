@@ -27,6 +27,26 @@ Gnutella-derived supernode/leaf network with a Kademlia-style DHT and hashlinks.
 - Added native BitTorrent in 2009; that never displaced dedicated clients.
 - Peak ~1M users in 2005; now legacy.
 
+## Client features
+
+Reference client: Ares Galaxy. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (hosted rooms, arlnk://chatroom) |
+| Private messages | yes (direct IM, disableable) |
+| File lists / browse | partial (share browse via user/chat context) |
+| Profiles / user info | partial (nick, IP, speed, share count) |
+| Comments & ratings | no |
+| Friends / buddies | partial (chat favorites) |
+| Web UI / API / CLI | no (Windows GUI only) |
+| Media player / preview | yes (audio/video, preview while downloading, playlists) |
+| Forums / boards | no |
+| Hash links / collections | yes (arlnk:// hashlinks and magnet export) |
+| Bandwidth limits / scheduler | yes (limits and scheduler) |
+| Resume / partial files | yes (partial chunks) |
+| Other | media library, tabbed multi-search, remote queue priority, BitTorrent support |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Ares_Galaxy>

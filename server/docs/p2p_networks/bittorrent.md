@@ -42,6 +42,26 @@ mainly through hybrid torrents.
 - v2-only torrents are rare; hybrid v1+v2 is the transition path.
 - MSE/PE is de facto, not a BEP; it is obfuscation, not content encryption.
 
+## Client features
+
+Reference client: qBittorrent / Transmission / Deluge / libtorrent. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no |
+| Private messages | no |
+| File lists / browse | partial (torrent file list and selection; no peer directory browse) |
+| Profiles / user info | no |
+| Comments & ratings | no (index sites may host comments, not protocol) |
+| Friends / buddies | no |
+| Web UI / API / CLI | yes (qBittorrent Web UI/API, Transmission JSON-RPC, Deluge daemon RPC) |
+| Media player / preview | partial (qBittorrent external preview + sequential; others none) |
+| Forums / boards | no |
+| Hash links / collections | yes (btih and btmh magnets) |
+| Bandwidth limits / scheduler | yes (limits and schedulers; Transmission alt-speed) |
+| Resume / partial files | yes (fastresume, .part) |
+| Other | RSS, categories/labels, search plugins, torrent creator, sequential |
+
 ## Sources
 
 - <https://bittorrent.org/beps/bep_0003.html>

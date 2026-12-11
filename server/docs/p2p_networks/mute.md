@@ -28,6 +28,26 @@ Jason Rohrer's anonymous P2P network using ant-colony routing and pseudo-identit
 - Formal analysis found a pseudo-identity attack.
 - Not maintained since 2009.
 
+## Client features
+
+Reference client: MUTE. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | partial (rudimentary serverless chat) |
+| Private messages | no |
+| File lists / browse | no (search only) |
+| Profiles / user info | partial (pseudo-IDs only) |
+| Comments & ratings | no |
+| Friends / buddies | no |
+| Web UI / API / CLI | no (GUI; Kommute/MFC variants) |
+| Media player / preview | no |
+| Forums / boards | no |
+| Hash links / collections | partial (search by SHA-1/'Grab Hash'; no URI) |
+| Bandwidth limits / scheduler | no |
+| Resume / partial files | no (patch only proposed) |
+| Other | ant routing, no download queue, all transfers at once |
+
 ## Sources
 
 - <https://fr.wikipedia.org/wiki/MUTE>

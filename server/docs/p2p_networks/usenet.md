@@ -29,6 +29,26 @@ other. Not peer-to-peer in the file-sharing sense, but a viable download transpo
 - Only a small fraction of newsgroups still carry traffic.
 - Google Groups stopped Usenet posting in 2024.
 
+## Client features
+
+Reference client: INN + Pan/slrn. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no |
+| Private messages | no (email is separate) |
+| File lists / browse | partial (group list, overview, thread tree; not a filesystem) |
+| Profiles / user info | no (From/Organization headers only) |
+| Comments & ratings | partial (threaded posts and follow-ups; no ratings) |
+| Friends / buddies | no (killfiles and scorefiles only) |
+| Web UI / API / CLI | yes (NNTP API; Pan/slrn/tin; web gateways) |
+| Media player / preview | partial (Pan article/inline-image preview) |
+| Forums / boards | yes (newsgroups are threaded boards) |
+| Hash links / collections | partial (Message-ID, news: URIs, NZB; no content hash) |
+| Bandwidth limits / scheduler | partial (connection limits and pipelining; no scheduler) |
+| Resume / partial files | yes (multipart reassembly + PAR2) |
+| Other | crossposting, moderated groups, killfiles/scoring, retention, peering |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Usenet>

@@ -29,6 +29,26 @@ tunnels, not on a native content store.
 - ~15k–20k routers visible to independent scans (project claims 40k+).
 - A Feb 2026 Sybil/DoS incident dented stability.
 
+## Client features
+
+Reference client: Java I2P + I2PSnark / i2pd. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | partial (IRC2P tunnel or XMPP; not built-in) |
+| Private messages | yes (Susimail, I2P-Bote) |
+| File lists / browse | no (torrent list only) |
+| Profiles / user info | partial (destinations, susidns address book) |
+| Comments & ratings | yes (I2PSnark per-torrent comments; no ratings) |
+| Friends / buddies | no |
+| Web UI / API / CLI | yes (router console, SAM/I2CP APIs, i2pd CLI) |
+| Media player / preview | yes (I2PSnark HTML5 player, image lightbox) |
+| Forums / boards | no (eepsite-hosted only) |
+| Hash links / collections | yes (b32/b64 destinations, magnets) |
+| Bandwidth limits / scheduler | yes (router share/limits; no scheduler) |
+| Resume / partial files | yes (BitTorrent resume) |
+| Other | eepsite hosting, bundled tracker, I2P-only netDB |
+
 ## Sources
 
 - <https://i2p.net/en/docs/overview/tech-intro/>

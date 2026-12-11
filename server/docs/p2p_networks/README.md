@@ -1,7 +1,7 @@
 # P2P networks
 
 Inventory of every protocol in the rustmule roadmap, researched December 2026. One document per
-network; this page aggregates the implementation-relevant features.
+network; this page aggregates protocol features and client-level features separately.
 
 ## Aggregated features
 
@@ -54,6 +54,48 @@ network; this page aggregates the implementation-relevant features.
 - **IPv6**: yes, partial, no, n/a (overlay), impl (implementation-dependent).
 - **Rust**: yes — usable library or client; partial — WIP, FFI, or incomplete; none.
 
+## Client features
+
+Client-level features in reference clients. Values: `Y` yes, `P` partial, `N` no, `—` not applicable, `?` unverified.
+
+| Network | Chat rooms | PM | File lists | Profiles | Comments | Friends | Web UI/API | Preview | Boards | Links | BW sched | Resume | Other |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| [eD2k](ed2k.md) | Y | Y | Y | P | Y | Y | Y | Y | N | Y | Y | Y | AICH repair, SecIdent, PowerShare, IP filter, UPnP |
+| [Kad](kad.md) | P | Y | Y | P | Y | Y | Y | Y | N | Y | Y | Y | Kad keyword and source lookup, nodes.dat bootstrap, KadGlobe telemetry |
+| [Overnet](overnet.md) | P | P | Y | P | P | Y | Y | N | N | Y | P | Y | multi-network daemon, DHT source lookup; network dead |
+| [iMule](imule.md) | P | Y | Y | P | Y | Y | P | Y | N | Y | Y | Y | Kad only over I2P SAM; no public eD2k interop |
+| [BitTorrent](bittorrent.md) | N | N | P | N | N | N | Y | P | N | Y | Y | Y | RSS, categories/labels, search plugins, torrent creator, sequential |
+| [Mainline DHT](mainline-dht.md) | N | N | — | N | N | N | — | — | N | Y | — | — | bootstrap nodes, BEP 44 storage; library only |
+| [WebTorrent](webtorrent.md) | N | N | P | N | N | N | P | Y | N | Y | Y | P | sequential strategy, Chromecast/AirPlay/DLNA casting |
+| [BitTorrent over I2P](bittorrent-i2p.md) | N | N | P | N | Y | N | Y | Y | N | Y | Y | Y | built-in open tracker, I2P netDB, UDP trackers |
+| [Soulseek](soulseek.md) | Y | Y | Y | Y | N | Y | Y | N | N | N | Y | Y | wishlist auto-rerun, paid privileges, similar-interest discovery |
+| [Direct Connect](direct-connect.md) | Y | Y | Y | Y | N | Y | Y | N | N | Y | Y | Y | hub rules (min share, slots, ratio), redirects, TTH identity |
+| [Gnutella](gnutella.md) | P | P | Y | N | P | P | P | P | N | Y | Y | Y | QRP, host cache, push proxies, PARQ, optional DHT, TLS/IPv6 |
+| [Gnutella2](gnutella2.md) | P | Y | Y | P | Y | N | N | Y | N | Y | Y | Y | multi-network client, album-art metadata, library manager, IRC |
+| [FastTrack](fasttrack.md) | N | P | Y | P | N | P | P | Y | N | P | P | Y | spoofable Participation Level credits, adware bundling |
+| [Ares](ares.md) | Y | Y | P | P | N | P | N | Y | N | Y | Y | Y | media library, tabbed multi-search, remote queue priority, BitTorrent support |
+| [OpenFT](openft.md) | N | N | P | P | N | N | Y | N | N | P | Y | P | multi-network plugin daemon, share resync, ratio/ETA display |
+| [MANOLITO](manolito.md) | Y | ? | ? | P | N | Y | N | Y | N | Y | ? | Y | MP3/Ogg only, multisource UDP downloads, adware in some builds |
+| [WinMX](winmx.md) | Y | Y | Y | P | N | Y | N | N | N | P | Y | Y | OpenNap support, chat bots/moderation, room-list workarounds |
+| [Perfect Dark](perfect-dark.md) | N | N | N | P | N | N | N | N | Y | Y | P | Y | 40 GB minimum share, NTFS, self-update, ECDSA-signed boards/files |
+| [Filetopia](filetopia.md) | Y | Y | Y | Y | Y | Y | N | ? | Y | ? | Y | Y | free-share vs trade modes, bouncers, room moderation, encrypted rooms |
+| [ANts](ants.md) | P | P | N | P | N | N | P | N | P | P | ? | Y | anonymous web hosting, multipath routing, auto source search |
+| [MUTE](mute.md) | P | N | N | P | N | N | N | N | N | P | N | N | ant routing, no download queue, all transfers at once |
+| [WASTE](waste.md) | Y | Y | Y | P | N | Y | N | N | N | N | P | ? | darknet 10-50 nodes, drag-drop send, 'Saturate' cover traffic |
+| [Napster](napster.md) | Y | Y | Y | P | N | Y | P | Y | N | N | N | P | six-pane GUI, library pane, search/transfer/feedback views |
+| [I2P](i2p.md) | P | Y | N | P | Y | N | Y | Y | N | Y | Y | Y | eepsite hosting, bundled tracker, I2P-only netDB |
+| [Hyphanet](hyphanet.md) | N | Y | N | P | P | Y | Y | N | Y | Y | Y | Y | freesites, WoT, Sone microblog, plugins |
+| [GNUnet](gnunet.md) | Y | Y | N | P | N | P | P | N | N | Y | Y | Y | GNS (RFC 9498), VPN, reclaimID, erasure-coded blocks |
+| [ZeroNet](zeronet.md) | N | Y | Y | P | Y | N | Y | P | Y | Y | N | Y | ZeroHello/ZeroBlog/ZeroWiki/ZeroName, Tor toggle, plugin API |
+| [RetroShare](retroshare.md) | Y | Y | Y | Y | Y | Y | Y | P | Y | Y | Y | Y | Turtle anonymous routing, VoIP, distant chat, channels |
+| [Tribler](tribler.md) | N | N | P | P | N | N | P | Y | N | Y | Y | Y | 0-3 hop onion, TrustChain tokens, decentralized keyword search |
+| [IPFS](ipfs.md) | N | N | Y | P | N | P | Y | P | N | Y | P | Y | pinning, MFS, IPNS, CAR import/export, UnixFS/DAG, gateways |
+| [Dat/Hypercore](dat-hypercore.md) | N | N | Y | P | N | P | P | N | N | P | N | Y | versioned snapshots, diff/mirror, real-time watch, Hyperbee/Hyperblobs, Autobase |
+| [FileTP](filetp-http-ftp.md) | N | N | N | N | N | N | Y | N | N | N | Y | Y | multi-network client, download queue, manual mirror sources |
+| [Usenet](usenet.md) | N | N | P | N | P | N | Y | P | Y | P | P | Y | crossposting, moderated groups, killfiles/scoring, retention, peering |
+| [libp2p](libp2p.md) | N | N | N | P | N | P | N | N | N | N | P | N | identify, ping, relay, DCUtR, AutoNAT, gossipsub, request-response, WebRTC |
+| [Kademlia](kademlia.md) | N | N | N | P | N | P | N | N | N | P | N | N | XOR iterative lookup, provider records, value expiry, Sybil considerations |
+
 ## Documents
 
 ### eDonkey family
@@ -105,5 +147,7 @@ network; this page aggregates the implementation-relevant features.
 
 - Facts were checked online in December 2026; each document links its sources.
 - Fields that could not be confirmed are marked "unverified" in the network document.
+- Client features describe reference clients, not protocol guarantees — many are client-only
+  additions. `?` marks behavior that could not be confirmed; see each document for the client used.
 - Not every entry is a network: libp2p and Kademlia are building blocks; FileTP and Usenet are
   transports. They are included because the roadmap lists them.

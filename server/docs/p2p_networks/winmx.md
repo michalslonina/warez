@@ -29,6 +29,26 @@ dark in 2005; a small patched community persists.
 - Winny's protocol was based on WinMX.
 - Proprietary crypto and hashing make reimplementation costly.
 
+## Client features
+
+Reference client: WinMX. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (native WPN rooms, primary-hosted) |
+| Private messages | yes (across rooms, blockable) |
+| File lists / browse | yes (Browse user share list) |
+| Profiles / user info | partial (whois: nick, connection, shares) |
+| Comments & ratings | no |
+| Friends / buddies | yes (Hotlist with online/offline notify) |
+| Web UI / API / CLI | no (Windows GUI; third-party bots/plugins) |
+| Media player / preview | no (plugins show now-playing) |
+| Forums / boards | no |
+| Hash links / collections | partial (hash-only search; no URI scheme) |
+| Bandwidth limits / scheduler | yes (bandwidth monitor/limits) |
+| Resume / partial files | yes |
+| Other | OpenNap support, chat bots/moderation, room-list workarounds |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/WinMX>

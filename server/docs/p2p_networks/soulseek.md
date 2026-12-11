@@ -29,6 +29,26 @@ login, discovery, and search brokering; transfers are peer-to-peer.
 - Clients also implement the historical distributed search tree.
 - Small files, strong sharing etiquette, per-user upload queues.
 
+## Client features
+
+Reference client: SoulseekQt / Nicotine+ / slskd. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (public and private rooms, room search, tickers) |
+| Private messages | yes |
+| File lists / browse | yes (browse share tree, zlib-compressed) |
+| Profiles / user info | yes (user info, interests, avatar, recommendations) |
+| Comments & ratings | no |
+| Friends / buddies | yes (watch/user list, buddy UI) |
+| Web UI / API / CLI | yes (slskd web UI + REST API; soulseek-rs CLI) |
+| Media player / preview | no (external player) |
+| Forums / boards | no (rooms only) |
+| Hash links / collections | no (no content hash; wishlist saves searches) |
+| Bandwidth limits / scheduler | yes (per-user/global limits) |
+| Resume / partial files | yes (byte offset; no partial sharing) |
+| Other | wishlist auto-rerun, paid privileges, similar-interest discovery |
+
 ## Sources
 
 - <https://nicotine-plus.org/doc/SLSKPROTOCOL.html>

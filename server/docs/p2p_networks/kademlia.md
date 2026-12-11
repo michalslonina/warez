@@ -28,6 +28,26 @@ the routing layer under Mainline DHT, eMule Kad, the IPFS DHT, HyperDHT, and dis
 - Every file-sharing DHT is a variant; a generic crate will not match eMule Kad on the wire.
 - Suitable as an internal building block, not as a network to integrate directly.
 
+## Client features
+
+Reference client: generic implementations. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no |
+| Private messages | no |
+| File lists / browse | no (key/value or provider records only) |
+| Profiles / user info | partial (node ID and contact at most) |
+| Comments & ratings | no |
+| Friends / buddies | partial (routing table and k-buckets; no friends) |
+| Web UI / API / CLI | no (libraries; no standard console) |
+| Media player / preview | no |
+| Forums / boards | no |
+| Hash links / collections | partial (keys are hashes in DHT uses) |
+| Bandwidth limits / scheduler | no |
+| Resume / partial files | no |
+| Other | XOR iterative lookup, provider records, value expiry, Sybil considerations |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Kademlia>

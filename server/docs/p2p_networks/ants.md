@@ -28,6 +28,26 @@ Java anonymous P2P with ant-colony/pheromone routing and cascaded connections. D
 - Criticized for possible Sybil/MITM weaknesses.
 - No development since 2008.
 
+## Client features
+
+Reference client: ANts P2P. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | partial (IRC-based, explicitly non-anonymous) |
+| Private messages | partial (via IRC) |
+| File lists / browse | no (full-text/path search and anonymous web servers) |
+| Profiles / user info | partial (pseudonyms/public keys only) |
+| Comments & ratings | no |
+| Friends / buddies | no |
+| Web UI / API / CLI | partial (local HTTP proxy for internal sites, Java GUI) |
+| Media player / preview | no |
+| Forums / boards | partial (can host anonymous web pages) |
+| Hash links / collections | partial (hash queries, eDonkey links) |
+| Bandwidth limits / scheduler | unknown |
+| Resume / partial files | yes (partial/multipath resume) |
+| Other | anonymous web hosting, multipath routing, auto source search |
+
 ## Sources
 
 - <https://fr.wikipedia.org/wiki/ANts_P2P>

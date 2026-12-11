@@ -28,6 +28,26 @@ Nullsoft's friend-to-friend darknet: a small encrypted mesh of trusted peers.
 - PCBC without sequence numbers/HMAC is cryptographically weak.
 - The model is a template for F2F design, not a usable network.
 
+## Client features
+
+Reference client: WASTE. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (private and public rooms) |
+| Private messages | yes (instant messages) |
+| File lists / browse | yes (browse shared files/folders) |
+| Profiles / user info | partial (nick and key fingerprint) |
+| Comments & ratings | no |
+| Friends / buddies | yes (trusted-key membership is the buddy list) |
+| Web UI / API / CLI | no (Windows GUI; BlackBelt fork cross-platform) |
+| Media player / preview | no |
+| Forums / boards | no |
+| Hash links / collections | no |
+| Bandwidth limits / scheduler | partial (no scheduler documented) |
+| Resume / partial files | unknown |
+| Other | darknet 10-50 nodes, drag-drop send, 'Saturate' cover traffic |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/WASTE>

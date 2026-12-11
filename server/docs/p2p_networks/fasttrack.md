@@ -28,6 +28,26 @@ Kazaa/iMesh supernode network. Historically massive, now dead.
 - Credit score was computed client-side and trivially forged.
 - Useful as a negative case study, not a target.
 
+## Client features
+
+Reference client: Kazaa / giFT. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no |
+| Private messages | partial (rudimentary IM from Kazaa 1.2) |
+| File lists / browse | yes (view all files a user shares) |
+| Profiles / user info | partial (limited) |
+| Comments & ratings | no |
+| Friends / buddies | partial (contacts; not clearly confirmed) |
+| Web UI / API / CLI | partial (giFT daemon with pluggable frontends; no web UI) |
+| Media player / preview | yes (Kazaa player, AVI preview of partial files) |
+| Forums / boards | no |
+| Hash links / collections | partial (sig2dat quicklinks; no collections) |
+| Bandwidth limits / scheduler | partial (speed limits; scheduler unverified) |
+| Resume / partial files | yes (byte ranges, partial preview) |
+| Other | spoofable Participation Level credits, adware bundling |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/FastTrack>

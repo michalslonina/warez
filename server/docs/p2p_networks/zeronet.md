@@ -28,6 +28,26 @@ Decentralized web of signed sites distributed over BitTorrent-style swarms and t
 - Signed sites, not an anonymity network.
 - ~1–2 dozen active English-speaking users (2024 estimate).
 
+## Client features
+
+Reference client: ZeroNet / forks. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no (ZeroMe/ZeroTalk zites) |
+| Private messages | yes (ZeroMail zite, ECIES + AES-256) |
+| File lists / browse | yes (zite file tree, ZeroUP file hosting) |
+| Profiles / user info | partial (site owner keys, ZeroID, ZeroMe profiles) |
+| Comments & ratings | yes (zite-level: ZeroTalk/ZeroMe comments and upvotes) |
+| Friends / buddies | no core (ZeroMe follows) |
+| Web UI / API / CLI | yes (local UI :43110, JSON API, CLI) |
+| Media player / preview | partial (browser HTML5; ZeroPlay zite) |
+| Forums / boards | yes (ZeroTalk, ZeroBoard zites) |
+| Hash links / collections | yes (zite addresses, zero:// links, Bigfile Merkle root) |
+| Bandwidth limits / scheduler | no core |
+| Resume / partial files | yes (Bigfile piecefield, partial files) |
+| Other | ZeroHello/ZeroBlog/ZeroWiki/ZeroName, Tor toggle, plugin API |
+
 ## Sources
 
 - <https://github.com/HelloZeroNet/ZeroNet>

@@ -29,6 +29,26 @@ bandwidth tokens.
 - Onion exit nodes see traffic; anonymity is weaker than Tor.
 - Early-2026 ISP blacklisting of exits caused outages.
 
+## Client features
+
+Reference client: Tribler. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no (channels are torrent collections) |
+| Private messages | no |
+| File lists / browse | partial (torrent list, channel contents, playlists) |
+| Profiles / user info | partial (channel identity, TrustChain peer identity) |
+| Comments & ratings | no (unverified) |
+| Friends / buddies | no (TrustChain bandwidth graph) |
+| Web UI / API / CLI | partial (REST API + Qt GUI; no full web UI or CLI) |
+| Media player / preview | yes (built-in player, BitTorrent streaming) |
+| Forums / boards | no |
+| Hash links / collections | yes (magnets/infohashes, channel and playlist refs) |
+| Bandwidth limits / scheduler | yes (limits, time-of-day allocation) |
+| Resume / partial files | yes (libtorrent resume data) |
+| Other | 0-3 hop onion, TrustChain tokens, decentralized keyword search |
+
 ## Sources
 
 - <https://github.com/Tribler/tribler>

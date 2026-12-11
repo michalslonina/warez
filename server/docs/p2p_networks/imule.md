@@ -29,6 +29,26 @@ network.
 - No public eD2k network interoperability.
 - Attempts to tunnel stock eMule through I2P still failed at actual transfer (2024).
 
+## Client features
+
+Reference client: iMule (aMule fork). Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | partial (aMule-derived direct chat; channels unverified) |
+| Private messages | yes (eD2k messages over I2P; unverified) |
+| File lists / browse | yes (aMule share lists; unverified) |
+| Profiles / user info | partial (aMule client details) |
+| Comments & ratings | yes (Kad comments; unverified) |
+| Friends / buddies | yes (aMule friend list; unverified) |
+| Web UI / API / CLI | partial (aMule tools; bundled build unverified) |
+| Media player / preview | yes (external player, aMule behavior) |
+| Forums / boards | no |
+| Hash links / collections | yes (ed2k:// and magnet links) |
+| Bandwidth limits / scheduler | yes (aMule limits) |
+| Resume / partial files | yes (aMule partial files) |
+| Other | Kad only over I2P SAM; no public eD2k interop |
+
 ## Sources
 
 - <https://de.wikipedia.org/wiki/IMule>

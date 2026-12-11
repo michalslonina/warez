@@ -29,6 +29,26 @@ DHTs.
 - KRPC is plaintext; anyone on-path can observe lookups.
 - Node counts cited for 2026 (~10M) are unverified.
 
+## Client features
+
+Reference client: no user-facing client. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no |
+| Private messages | no |
+| File lists / browse | n/a (no content; host client UI) |
+| Profiles / user info | no |
+| Comments & ratings | no |
+| Friends / buddies | no |
+| Web UI / API / CLI | n/a (host client provides it) |
+| Media player / preview | n/a |
+| Forums / boards | no |
+| Hash links / collections | yes (resolves magnets by infohash) |
+| Bandwidth limits / scheduler | n/a (host client) |
+| Resume / partial files | n/a (node state is ephemeral) |
+| Other | bootstrap nodes, BEP 44 storage; library only |
+
 ## Sources
 
 - <https://bittorrent.org/beps/bep_0005.html>

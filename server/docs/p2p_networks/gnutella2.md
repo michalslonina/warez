@@ -27,6 +27,26 @@ Shareaza's two-tier hub/leaf protocol. Despite the name it is not Gnutella-compa
 - No active development; small residual user base.
 - Legacy-only; avoid for security-sensitive use.
 
+## Client features
+
+Reference client: Shareaza. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | partial (Shareaza chat/IRC; no standard rooms, unverified) |
+| Private messages | yes (Shareaza private messages) |
+| File lists / browse | yes (browse host, shared-file list) |
+| Profiles / user info | partial (Shareaza profile: name, location, interests, avatar) |
+| Comments & ratings | yes (G2 metadata ratings and comments in results) |
+| Friends / buddies | no |
+| Web UI / API / CLI | no (GUI only) |
+| Media player / preview | yes (integrated media player) |
+| Forums / boards | no |
+| Hash links / collections | yes (magnet, ed2k, SHA-1/TTH; collections) |
+| Bandwidth limits / scheduler | yes (scheduler and limits) |
+| Resume / partial files | yes (TTH-verified swarming and partial files) |
+| Other | multi-network client, album-art metadata, library manager, IRC |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Gnutella2>

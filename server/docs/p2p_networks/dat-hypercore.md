@@ -29,6 +29,26 @@ the live stack is Holepunch's Hypercore/Hyperswarm/Hyperdrive.
 - Strong mobile NAT traversal; Bluetooth discovery via the Pear stack.
 - No content search — you must already know the public key.
 
+## Client features
+
+Reference client: Hyperdrive / Pear. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no core (Keet app supplies DMs, groups, channels, calls) |
+| Private messages | no core (Keet) |
+| File lists / browse | yes (readdir/list/entry, versioned filesystem) |
+| Profiles / user info | partial (key/invite identity; Keet nickname/avatar) |
+| Comments & ratings | no |
+| Friends / buddies | partial (Hyperswarm topics; Keet contacts) |
+| Web UI / API / CLI | partial (JS API + Pear CLI; no standard web UI/RPC) |
+| Media player / preview | no core (app-layer playback) |
+| Forums / boards | no |
+| Hash links / collections | partial (hyper://<key>/path, 32-byte keys) |
+| Bandwidth limits / scheduler | no core |
+| Resume / partial files | yes (sparse/on-demand, downloadRange) |
+| Other | versioned snapshots, diff/mirror, real-time watch, Hyperbee/Hyperblobs, Autobase |
+
 ## Sources
 
 - <https://github.com/holepunchto/hypercore>

@@ -29,6 +29,26 @@ eMule/aMule and a small Rust server revival.
 - Credits reward upload history; fresh clients start in long queues.
 - AICH is integrity only, not encryption.
 
+## Client features
+
+Reference client: eMule / aMule. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (eMule IRC client; aMule direct chat) |
+| Private messages | yes (protocol message opcodes) |
+| File lists / browse | yes (peer share lists) |
+| Profiles / user info | partial (client details, High/Low ID, credits; no social profile) |
+| Comments & ratings | yes (file comments and ratings, Kad-distributed) |
+| Friends / buddies | yes (friend list and reserved upload slot) |
+| Web UI / API / CLI | yes (eMule WebServer; amuled + amuleweb/amulecmd/amulegui/amuleapi) |
+| Media player / preview | yes (partial-file preview via external player) |
+| Forums / boards | no |
+| Hash links / collections | yes (ed2k:// links, .emulecollection) |
+| Bandwidth limits / scheduler | yes (up/down caps, category and time scheduler) |
+| Resume / partial files | yes (.part/.part.met) |
+| Other | AICH repair, SecIdent, PowerShare, IP filter, UPnP |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/EDonkey_network>

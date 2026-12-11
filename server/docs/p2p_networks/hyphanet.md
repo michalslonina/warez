@@ -29,6 +29,26 @@ exposes IPs to peers, darknet does not.
 - Not a general anonymity tool; a distributed datastore.
 - Name split since 2023: "Freenet" now refers to Ian Clarke's Rust rewrite.
 
+## Client features
+
+Reference client: Hyphanet FProxy / FCP. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | no |
+| Private messages | yes (Freemail; FMS private messages) |
+| File lists / browse | no (download queue and freesite browsing; no peer browse) |
+| Profiles / user info | partial (node identity, WoT pseudonyms, Freemail addresses) |
+| Comments & ratings | partial (FMS/Frost threads and WoT scores; no per-file ratings) |
+| Friends / buddies | yes (darknet friend nodes, WoT trust graph) |
+| Web UI / API / CLI | yes (FProxy, FCP API, jSite/freesitemgr tools) |
+| Media player / preview | no (browser plays served content) |
+| Forums / boards | yes (FMS, Frost) |
+| Hash links / collections | yes (CHK/KSK/SSK/USK URIs, signed freesites) |
+| Bandwidth limits / scheduler | yes (up/down limits) |
+| Resume / partial files | yes (FProxy partial downloads) |
+| Other | freesites, WoT, Sone microblog, plugins |
+
 ## Sources
 
 - <https://www.hyphanet.org/>

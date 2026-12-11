@@ -28,6 +28,26 @@ The first mass-market P2P system: a central index with peer-to-peer transfers. S
 - The modern "Napster" brand is unrelated to the protocol.
 - Relevant only as the canonical centralized-index design.
 
+## Client features
+
+Reference client: Napster. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (public genre channels and user rooms) |
+| Private messages | yes (one-to-one IM) |
+| File lists / browse | yes (browse user libraries) |
+| Profiles / user info | partial (nick, connection, share count) |
+| Comments & ratings | no |
+| Friends / buddies | yes (Hotlist with online/offline notify) |
+| Web UI / API / CLI | partial (CLI nap with IRC-like commands; no web UI) |
+| Media player / preview | yes (MP3 player, play while downloading) |
+| Forums / boards | no |
+| Hash links / collections | no (MD5 in protocol, no link scheme) |
+| Bandwidth limits / scheduler | no |
+| Resume / partial files | partial (client tracked incomplete transfers) |
+| Other | six-pane GUI, library pane, search/transfer/feedback views |
+
 ## Sources
 
 - <https://en.wikipedia.org/wiki/Napster>

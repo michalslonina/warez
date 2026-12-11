@@ -29,6 +29,26 @@ ADC is the modern, hash-verified one.
 - Hubs are curated communities; private hubs add access control.
 - Public hublists show roughly 26k–32k concurrent users (unverified).
 
+## Client features
+
+Reference client: DC++ / EiskaltDC++ / AirDC++. Features vary by client.
+
+| Feature | Support |
+|---|---|
+| Chat rooms | yes (hub main chat) |
+| Private messages | yes |
+| File lists / browse | yes (GetFileList/ADC GET list; partial file lists with PFSR) |
+| Profiles / user info | yes (INF description, tag, share size, connection) |
+| Comments & ratings | no (hub rules and moderation instead) |
+| Friends / buddies | yes (favourite users/hubs with presence) |
+| Web UI / API / CLI | yes (EiskaltDC++ daemon + CLI/Web UI; AirDC++ web/API; stock DC++ GUI only) |
+| Media player / preview | no (external VLC/preview in some mods) |
+| Forums / boards | no |
+| Hash links / collections | yes (TTH/magnet links, TTH search; no collections) |
+| Bandwidth limits / scheduler | yes (limits; Eiskalt timetable) |
+| Resume / partial files | yes (segmented multi-source, PFSR) |
+| Other | hub rules (min share, slots, ratio), redirects, TTH identity |
+
 ## Sources
 
 - <https://dc-protocols.github.io/ADC.html>
