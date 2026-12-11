@@ -4,6 +4,12 @@ A security-first, multi-network P2P daemon written in Rust — an eventual repla
 
 **Status: pre-alpha. Nothing is implemented yet.**
 
+## Design
+
+- [Architecture](docs/architecture.md)
+- [Security model](docs/security.md)
+- [Control plane](docs/ipc.md)
+
 ## Protocol roadmap
 
 Every protocol below is currently **unsupported**. The list is an inventory of what could
